@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# audio inputs / intermediate files people will run this against locally
+*.wav
+*.mp3
+*.m4a
+*.combined.wav
+
+# generated output
+transcript.txt
+transcript.srt
+transcript.json
